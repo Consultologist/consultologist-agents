@@ -33,8 +33,12 @@ repeated here; `bindings.json` names the ones a model writes.
 
 ## The version
 
-`v2026.12.2`, in `bindings.json`, `agents.json` and every `$id`, is the
-example version `package-format-v31.md` uses. The release sets the real one.
+`v2026.12.2`, in `bindings.json`, `agents.json` and every `$id`, is this
+catalogue's version (Consultologist-Blazor#1504), and the engine attests it.
+The catalogue isn't uploaded to the registry: the engine reads it from its
+pinned copy of this repository. The one thing its release publishes is the
+`judgement` agent (`agents/judgement.yaml`), whose Foundry version 1 is created
+when the release merges to `main`.
 
 ## Readings taken while writing
 
